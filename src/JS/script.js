@@ -92,23 +92,29 @@ window.addEventListener("scroll", () => {
 // Formulário de contato
 const contactForm = document.getElementById("contactForm")
 
-contactForm.addEventListener("submit", (e) => {
+contactForm.addEventListener("submit", async (e) => {
   e.preventDefault()
 
   const formData = new FormData(contactForm)
-  const data = Object.fromEntries(formData)
+  const button = contactForm.querySelector('button[type="submit"]')
+  button.disabled = true
 
-  console.log("[v0] Dados do formulário:", data)
+  try {
+    // Formspree responde em JSON quando recebe o cabeçalho Accept
+    const response = await fetch("https://formspree.io/f/mgvndqaj", {
+      method: "POST",
+      body: formData,
+      headers: { Accept: "application/json" },
+    })
+    if (!response.ok) throw new Error("Falha no envio")
 
-  fetch('https://formspree.io/f/mgvndqaj', {
-    method: 'POST',
-    body: formData
-})
-  // Aqui você pode adicionar a lógica para enviar o formulário
-  // Por exemplo, usando fetch para enviar para um servidor
-
-  alert("Mensagem enviada com sucesso! Entrarei em contato em breve.")
-  contactForm.reset()
+    alert("Mensagem enviada com sucesso! Entrarei em contato em breve.")
+    contactForm.reset()
+  } catch (error) {
+    alert("Não foi possível enviar agora. Tente de novo em instantes ou me chame pelo LinkedIn.")
+  } finally {
+    button.disabled = false
+  }
 })
 
 // Efeito de digitação no título (opcional)
