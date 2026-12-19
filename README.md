@@ -1,112 +1,76 @@
-# Portfolio Website
+<div align="center">
 
-Um site de portfólio moderno e responsivo com tema alternável entre claro e escuro, desenvolvido com HTML, CSS e JavaScript puro.
+# Portfólio (versão anterior)
 
-## ✨ Funcionalidades
+**Meu primeiro portfólio pessoal: página única com tema claro e escuro, habilidades, projetos, experiência e formulário de contato.**
 
-- **Tema Alternável**: Alterne entre modo claro e escuro com um clique
-- **Design Responsivo**: Funciona perfeitamente em desktop, tablet e mobile
-- **Seções Completas**:
-  - Hero/Introdução com apresentação
-  - Sobre Mim com descrição profissional
-  - Skills com tecnologias e ferramentas
-  - Projetos com links para GitHub e demos
-  - Experiência profissional
-  - Contatos com formulário funcional
-- **Navegação Suave**: Scroll suave entre seções
-- **Animações**: Transições e efeitos visuais modernos
-- **Formulário de Contato**: Integrado e pronto para uso
+[![Demo ao vivo](https://img.shields.io/badge/demo-ao%20vivo-8B5CF6?style=flat-square)](https://betobelch.github.io/Main-Portfolio-Roberto/)
+[![Portfólio atual](https://img.shields.io/badge/portf%C3%B3lio%20atual-Bit%20%26%20Tra%C3%A7o-111111?style=flat-square)](https://any.bittracos.workers.dev)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+[![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-blue?style=flat-square)](LICENSE)
 
-## 🎨 Paleta de Cores
+🇧🇷 Português · [🇺🇸 English](README.en.md)
 
-### Modo Escuro (Padrão)
-- **Principal**: Preto (#000000)
-- **Secundária**: Roxo (#8b5cf6)
-- **Texto**: Branco e tons de cinza
+</div>
 
-### Modo Claro
-- **Principal**: Branco (#ffffff)
-- **Secundária**: Preto (#000000)
-- **Texto**: Preto e tons de cinza escuro
+> **Esta é a versão anterior do meu portfólio (2025).** O portfólio atual é o
+> [Bit & Traço](https://any.bittracos.workers.dev), com código em [betobelch/Bit-Tra-o](https://github.com/betobelch/Bit-Tra-o).
+> Este repositório fica como registro da evolução.
 
+![Página inicial do portfólio em tema claro, com o título "Olá, eu sou Desenvolvedor Roberto", botões Ver Projetos e Entre em Contato e o aviso de versão anterior](docs/captura.png)
 
-## 📁 Estrutura do Projeto
+## O problema
 
-\`\`\`
-portfolio-website/
-│
-├── index.html          # Estrutura HTML principal
-├── styles.css          # Estilos e tema
-├── script.js           # Funcionalidades JavaScript
-└── README.md           # Documentação
-\`\`\`
+No início da carreira, eu precisava de um lugar único para mostrar quem sou, o que sei fazer e os projetos que já
+tinha publicado, com um caminho fácil para recrutadores e clientes entrarem em contato.
 
-## 🛠️ Tecnologias Utilizadas
+## A solução
 
-- **HTML5**: Estrutura semântica
-- **CSS3**: Estilização moderna com variáveis CSS e flexbox
-- **JavaScript**: Interatividade e alternância de tema
-- **LocalStorage**: Persistência da preferência de tema
+Um site de página única, em HTML, CSS e JavaScript puro:
 
-## 📝 Personalização
+- **Apresentação** com efeito de digitação no título.
+- **Sobre mim**, **habilidades** (front-end, back-end, banco de dados, ferramentas, mobile e design) e **experiência**.
+- **Projetos** com links para a demo e para o código: [Barbie Dream Stay](https://github.com/betobelch/Barbie-Dream-Stay), [Floricultura](https://github.com/betobelch/Floricultura-Site) e [RetroZone 2000](https://github.com/betobelch/retrozone-2000).
+- **Tema claro e escuro**, lembrado pelo navegador.
+- **Formulário de contato** que envia mensagens pelo Formspree, sem back-end próprio.
+- **Layout responsivo** com menu mobile e rolagem suave.
 
-### Alterar Informações Pessoais
+## Tecnologias
 
-Edite o arquivo `index.html` e substitua:
-- Nome e título na seção hero
-- Descrição na seção "Sobre Mim"
-- Skills e tecnologias
-- Projetos com seus próprios links
-- Experiências profissionais
-- Informações de contato
+HTML, CSS com variáveis para os dois temas, JavaScript puro e `localStorage`, e [Formspree](https://formspree.io) para o
+formulário.
 
-### Modificar Cores
+## Resultado
 
-No arquivo `styles.css`, ajuste as variáveis CSS:
+- **No ar** em [betobelch.github.io/Main-Portfolio-Roberto](https://betobelch.github.io/Main-Portfolio-Roberto/), sem erros no console e sem links quebrados (o favicon apontava para uma pasta que não existia e foi corrigido).
+- **Sem rolagem lateral** no celular, conferido a 390 px.
+- Serviu de base para o portfólio atual: o Bit & Traço manteve a ideia de página única com projetos e contato, e acrescentou estudos de caso com problema, solução e resultado.
 
-\`\`\`css
-:root {
-    --bg-primary: #000000;
-    --bg-secondary: #111111;
-    --accent: #8b5cf6;
-    /* ... outras variáveis */
-}
-\`\`\`
+## Como rodar
 
+Abra `index.html` no navegador. Não há dependências.
 
-## 📧 Configurar Formulário de Contato
+## Estrutura
 
-O formulário atualmente usa `mailto:`. e foi configurado para o recebimento de emails em:
+```
+index.html          página única
+src/
+  CSS/styles.css    estilos e temas claro e escuro
+  JS/script.js      tema, menu, digitação, rolagem e formulário
+  assets/img/       capturas dos projetos e favicon
+docs/               captura de tela
+```
 
+## Licença
 
-www.formspree.com
-
-
-## 📱 Responsividade
-
-O site é totalmente responsivo com breakpoints em:
-- Mobile: < 768px
-- Tablet: 768px - 1024px
-- Desktop: > 1024px
-
-## ⚡ Performance
-
-- Sem dependências externas
-- CSS e JS minificáveis
-- Imagens otimizáveis
-- Carregamento rápido
-
-## 📄 Licença
-
-Este projeto está sob a licença MIT. Sinta-se livre para usar, modificar e distribuir.
-
-## 🤝 Contribuições
-
-Contribuições são bem-vindas! Sinta-se à vontade para:
-- Reportar bugs
-- Sugerir novas funcionalidades
-- Enviar pull requests
+[MIT](LICENSE).
 
 ---
 
-Desenvolvido com 💜 por Roberto B.
+<div align="center">
+
+Feito por **Roberto Belchior** · [Bit & Traço](https://any.bittracos.workers.dev)
+
+</div>
